@@ -33,6 +33,7 @@ Cons:
 ## The model
 
 Slips:
+
 $$
 \kappa = \frac{R\omega_w}{u_w}
 $$
